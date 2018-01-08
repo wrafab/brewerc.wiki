@@ -1,1 +1,1 @@
-Hello my name is Dewight. And I really like to think I'm smart so I decided that I should take this class, big miss steak. But i hope to learn many things and move my education forward through making cool things. 
+![](http://ettc.net/imagesNew/makerspaceText.png)Hello my name is Dewight. And I really like to think I'm smart so I decided that I should take this class, big miss steak. But i hope to learn many things and move my education forward through making cool things. 
